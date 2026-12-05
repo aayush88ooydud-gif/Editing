@@ -1,0 +1,6 @@
+{
+  "name": "PunchCut",
+  "description": "AI-powered short video editor for automatic captions and comedic sound design cues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
